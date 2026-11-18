@@ -5,7 +5,7 @@ Its screen uses only Megalodonte components; JSONC is rendered by the Android br
 The [Android JSONC guide](https://github.com/eliezer-dev-software-enginner/megalodonte-android/blob/main/docs/JSONC_ANDROID.md)
 lists the supported component types, bindings and platform-specific properties.
 
-Install JDK 25 and Android SDK Platform 35. The Gradle build requires checkouts
+Install JDK 17 and Android SDK Platform 35. The Gradle build requires checkouts
 of `megalodonte-android`, `megalodonte-core`, `megalodonte-theme`, and
 `megalodonte-reactivity-portable`. Place them in this layout relative to the
 project root:
