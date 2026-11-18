@@ -7,7 +7,7 @@ lists the supported component types, bindings and platform-specific properties.
 
 Install JDK 17 and Android SDK Platform 35. The Gradle build requires checkouts
 of `megalodonte-android`, `megalodonte-core`, `megalodonte-theme`, and
-`megalodonte-reactivity-portable`. Place them in this layout relative to the
+`megalodonte-reactivity`. Place them in this layout relative to the
 project root:
 
 ```text
@@ -16,7 +16,7 @@ framework/
   libraries/
     megalodonte-core/
     megalodonte-theme/
-    megalodonte-reactivity-portable/
+    megalodonte-reactivity/
 ```
 
 Set `MEGALODONTE_ANDROID_HOME` to `framework/megalodonte-android` when using
