@@ -1,9 +1,6 @@
 # Calculadora
 
-Megalodonte Android application using **native** UI. The app targets Android 15 (API 35).
-Its screen uses only Megalodonte components; JSONC is rendered by the Android bridge.
-The [Android JSONC guide](https://github.com/eliezer-dev-software-enginner/megalodonte-android/blob/main/docs/JSONC_ANDROID.md)
-lists the supported component types, bindings and platform-specific properties.
+Megalodonte Android application using **native** UI. The app targets Android 15 (API 35). Its screen uses only Megalodonte components.
 
 Install JDK 17 and Android SDK Platform 35. The Gradle build requires checkouts
 of `megalodonte-android`, `megalodonte-core`, `megalodonte-theme`, and
